@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linux Terminal Simulator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="terminal">
+        <div id="output"></div>
+        <div id="input-line">
+            <span id="prompt">user@linux-simulator:~$ </span>
+            <input type="text" id="command-input" autofocus>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.6.1/sql-wasm.js"></script>
+    <script src="database.js"></script>
+    <script src="settings.js"></script>
+    <script src="script.js"></script>
+    <script src="file-operations.js"></script>
+    <script src="user-management.js"></script>
+    <script src="network-commands.js"></script>
+    <script src="editors-tools.js"></script>
+    <script src="package-managers.js"></script>
+    <script src="system-info.js"></script>
+    <script src="misc-commands-fixed.js"></script>
+</body>
+</html>
